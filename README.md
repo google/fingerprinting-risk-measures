@@ -1,6 +1,9 @@
 # README
 
-This repository contains the analysis code for the paper “An Improved Entropy Measure for Web Browser Fingerprinting Risk” by Alex Berke, Enrico Bacis, and Umar Syed, published in the Proceedings of The Privacy Enhancing Technologies Symposium, 2026.
+This repository contains the analysis code for the [paper](https://petsymposium.org/popets/2026/popets-2026-0102.php), published via PETS, “An Improved Entropy Measure for Web Browser Fingerprinting Risk”.
+
+Citation:
+> Berke, Alex, Enrico Bacis, and Umar Syed. "An Improved Entropy Measure for Web Browser Fingerprinting Risk." Proceedings on Privacy Enhancing Technologies (2026). https://petsymposium.org/popets/2026/popets-2026-0102.php
 
 ## Abstract
 
